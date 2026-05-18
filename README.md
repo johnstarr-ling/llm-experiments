@@ -24,8 +24,8 @@ python -m pip install -r requirements.txt
 
 ## Use: <a name="use"></a> | [back to top](#toc)
 
-### `data.py` builds the runs.
-`data.py` takes in a `csv` file of either a) human experiment data that contains participant labels and sentence strings, or b) sentence strings & their corresponding item number and conditions. Think ABCs:
+### `data.py` builds the runs (if that's all you want to do).
+`data.py` takes in a `csv` file of either a) human experiment data that contains participant labels and sentence strings, or b) sentence strings & their corresponding item number and conditions. Think ABCs (without the C):
 
 For a), use the `Aligner`:
 ```python data.py -i $INPUT_FILE -o $OUTPUT_DIR -t builder```
@@ -33,17 +33,24 @@ where `$INPUT_FILE` is the human experiment data and `$OUTPUT_DIR` is the direct
 
 For b), use the `Builder`:
 ```python data.py -i $INPUT_FILE -o $OUTPUT_DIR -n $NUM_RUNS -t aligner```
-where `$INPUT_FILE` and `$OUTPUT_DIR` are used as they are in the `Aligner`, and where `$NUM_RUNS` is the total number of runs you want to generate. Note that the `Builder` creates two kinds of runs: random runs (where conditions are balanced across items randomly and then prefixed in a random order), and controlled runs (where conditions are balanced across items randomly and then ordered in a specific way). There are two kinds of controlled runs: alternating (where conditions alternate back and forth every item) and block (where all items for one condition are placed in a row). These two kinds of controlled runs allow you to establish effect baselines. *This script is currently being adopted from some util functions that I've been using the past few years.*
+where `$INPUT_FILE` and `$OUTPUT_DIR` are used as they are in the `Aligner`, and where `$NUM_RUNS` is the total number of runs you want to generate. Note that the `Builder` creates two kinds of runs: random runs (where conditions are balanced across items randomly and then prefixed in a random order), and controlled runs (where conditions are balanced across items randomly and then ordered in a specific way). There are two kinds of controlled runs: alternating (where conditions alternate back and forth every item) and block (where all items for one condition are placed in a row). These two kinds of controlled runs allow you to establish effect baselines. 
 
 
 
 ### `main.py` calculates the surprisal values.
-*This script is currently being adopted from some util functions that I've been using the past few years.*
+`main.py` takes in a `csv` file identical to those described above. It will output both sentence-level and per-word surprisal estimates.
 
+To run the `Aligner`:
+```python main.py -i inputs/stimuli.csv -o runs/ -t build -n 3```
+
+To run the `Builder`:
+```python main.py -i inputs/participants.csv -o aligner_runs/ -t align```
+
+Sample runs & surprisal outputs for both the `Aligner` and the `Builder` can be found in the `aligner_runs` and `builder_runs` files, respectively.
 
 ## Citation: <a name="citation"></a> | [back to top](#toc)
 If you use this repository, please use the following citation:
 ```
-Starr, J.R. (2025). `psycho-llms`. GitHub repository.
+Starr, J.R. (2026). `psycho-llms`. GitHub repository.
 ```
 

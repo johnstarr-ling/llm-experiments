@@ -1,0 +1,25 @@
+item,condition,sentence
+1,DO,The teacher sent the student a letter about the assignment.
+1,PO,The teacher sent a letter to the student about the assignment.
+2,DO,The chef gave the waiter a plate of pasta.
+2,PO,The chef gave a plate of pasta to the waiter.
+3,DO,The manager handed the intern a folder with the documents.
+3,PO,The manager handed a folder with the documents to the intern.
+4,DO,The father read the child a story before bed.
+4,PO,The father read a story to the child before bed.
+5,DO,The nurse gave the patient a pill for the pain.
+5,PO,The nurse gave a pill for the pain to the patient.
+6,DO,The librarian handed the visitor a map of the building.
+6,PO,The librarian handed a map of the building to the visitor.
+7,DO,The coach threw the player a towel after the game.
+7,PO,The coach threw a towel to the player after the game.
+8,DO,The assistant sent the director a copy of the report.
+8,PO,The assistant sent a copy of the report to the director.
+9,DO,The grandmother left the nephew a note on the counter.
+9,PO,The grandmother left a note on the counter to the nephew.
+10,DO,The officer handed the driver a ticket for the violation.
+10,PO,The officer handed a ticket for the violation to the driver.
+11,DO,The bartender poured the customer a glass of water.
+11,PO,The bartender poured a glass of water for the customer.
+12,DO,The professor showed the student a diagram of the structure.
+12,PO,The professor showed a diagram of the structure to the student.

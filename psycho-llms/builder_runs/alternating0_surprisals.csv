@@ -1,0 +1,13 @@
+run,sentence_id,sentence_surprisal,word_surprisals
+alternating0,1,55.95262575149536,"{'<|endoftext|>': 5.941, 'The': 7.6899, 'librarian': 10.648, 'handed': 7.9947, 'a': 3.3251, 'map': 5.9259, 'of': 1.0671, 'the': 1.4884, 'building': 6.3928, 'to': 0.7989, 'visitor.': 5.8656}"
+alternating0,2,39.100069999694824,"{'The': 2.3336, 'chef': 9.7252, 'gave': 4.4076, 'the': 1.7882, 'waiter': 4.7994, 'a': 0.4145, 'plate': 2.7642, 'of': 0.3214, 'pasta.': 5.0696}"
+alternating0,3,43.96018123626709,"{'The': 1.0739, 'officer': 7.7229, 'handed': 1.8491, 'a': 1.0748, 'ticket': 7.8855, 'for': 1.6653, 'the': 0.2904, 'violation': 7.2603, 'to': 2.5369, 'driver.': 4.5633}"
+alternating0,4,39.47020888328552,"{'The': 1.1765, 'coach': 7.6598, 'threw': 8.9645, 'the': 1.0105, 'player': 5.042, 'a': 1.504, 'towel': 3.8703, 'after': 4.3092, 'game.': 1.5666}"
+alternating0,5,37.79802060127258,"{'The': 1.5324, 'bartender': 6.462, 'poured': 5.4891, 'a': 1.6611, 'glass': 1.96, 'of': 0.0466, 'water': 1.7429, 'for': 5.2541, 'the': 0.362, 'customer.': 6.4999}"
+alternating0,6,37.36667823791504,"{'The': 1.0634, 'assistant': 5.6737, 'sent': 8.4815, 'the': 0.5434, 'director': 7.3915, 'a': 1.687, 'copy': 3.999, 'of': 0.019, 'report.': 4.9182}"
+alternating0,7,40.036354064941406,"{'The': 1.1375, 'manager': 2.4963, 'handed': 2.4459, 'a': 2.0563, 'folder': 6.5647, 'with': 1.6257, 'the': 0.1597, 'documents': 5.8405, 'to': 1.4099, 'intern.': 10.7038}"
+alternating0,8,35.49314999580383,"{'The': 0.5595, 'teacher': 5.6438, 'sent': 3.2503, 'the': 0.743, 'student': 2.0297, 'a': 0.5192, 'letter': 2.4069, 'about': 2.8883, 'assignment.': 6.7499}"
+alternating0,9,35.6300106048584,"{'The': 0.4554, 'father': 7.4921, 'read': 4.4126, 'a': 1.4785, 'story': 4.9257, 'to': 4.9723, 'the': 0.2261, 'child': 3.3777, 'before': 5.2891, 'bed.': 5.287}"
+alternating0,10,34.72553205490112,"{'The': 0.4318, 'nurse': 4.543, 'gave': 2.7, 'the': 1.576, 'patient': 3.6972, 'a': 0.6089, 'pill': 4.082, 'for': 2.4046, 'pain.': 4.455}"
+alternating0,11,36.87000560760498,"{'The': 0.3318, 'professor': 5.4219, 'showed': 5.934, 'a': 2.1445, 'diagram': 5.0701, 'of': 0.629, 'the': 0.1173, 'structure': 5.2736, 'to': 2.3772, 'student.': 1.2858}"
+alternating0,12,34.4432008266449,"{'The': 0.3359, 'grandmother': 8.1724, 'left': 4.8429, 'the': 0.5874, 'nephew': 11.177, 'a': 2.9206, 'note': 1.9048, 'on': 3.411, 'counter.': 5.7624}"

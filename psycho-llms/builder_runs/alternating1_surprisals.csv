@@ -1,0 +1,13 @@
+run,sentence_id,sentence_surprisal,word_surprisals
+alternating1,1,49.505842208862305,"{'<|endoftext|>': 5.6251, 'The': 7.6899, 'nurse': 10.8426, 'gave': 6.0996, 'the': 2.2589, 'patient': 2.4753, 'a': 0.9297, 'pill': 4.8077, 'for': 3.2256, 'pain.': 4.8061}"
+alternating1,2,45.37122869491577,"{'The': 1.8604, 'father': 8.3025, 'read': 6.5853, 'a': 2.2406, 'story': 3.7034, 'to': 3.6127, 'the': 0.5726, 'child': 1.743, 'before': 5.2854, 'bed.': 5.9144}"
+alternating1,3,47.128121852874756,"{'The': 1.136, 'manager': 8.601, 'handed': 5.0352, 'the': 2.125, 'intern': 11.8741, 'a': 3.8949, 'folder': 6.7663, 'with': 1.8365, 'documents.': 7.0054}"
+alternating1,4,47.11777210235596,"{'The': 1.0782, 'professor': 7.5874, 'showed': 5.2184, 'a': 2.6904, 'diagram': 4.7976, 'of': 0.6211, 'the': 0.1376, 'structure': 5.7795, 'to': 3.7931, 'student.': 2.9545}"
+alternating1,5,41.02128791809082,"{'The': 0.9567, 'coach': 7.3926, 'threw': 6.693, 'the': 1.055, 'player': 5.6267, 'a': 1.017, 'towel': 3.36, 'after': 4.5267, 'game.': 0.7246}"
+alternating1,6,45.71901893615723,"{'The': 0.9305, 'librarian': 7.4927, 'handed': 2.0994, 'a': 2.894, 'map': 5.4574, 'of': 1.1361, 'the': 0.0697, 'building': 4.3413, 'to': 0.7769, 'visitor.': 7.4605}"
+alternating1,7,36.84565591812134,"{'The': 0.7564, 'teacher': 2.7922, 'sent': 5.0147, 'the': 0.8418, 'student': 1.622, 'a': 0.8453, 'letter': 2.4237, 'about': 2.9065, 'assignment.': 7.6139}"
+alternating1,8,39.27913570404053,"{'The': 0.8058, 'officer': 6.9466, 'handed': 2.9749, 'a': 2.4839, 'ticket': 5.3017, 'for': 1.426, 'the': 0.108, 'violation': 3.7489, 'to': 2.0764, 'driver.': 5.8019}"
+alternating1,9,35.2887966632843,"{'The': 0.6099, 'assistant': 4.7959, 'sent': 6.9686, 'the': 0.2956, 'director': 8.2154, 'a': 1.1629, 'copy': 2.4992, 'of': 0.0429, 'report.': 3.3198}"
+alternating1,10,34.643428802490234,"{'The': 0.7011, 'chef': 8.3282, 'gave': 2.5726, 'a': 2.3978, 'plate': 5.8013, 'of': 0.2323, 'pasta': 3.3148, 'to': 0.3888, 'the': 0.0875, 'waiter.': 5.305}"
+alternating1,11,35.108736515045166,"{'The': 0.2985, 'grandmother': 8.2492, 'left': 4.5027, 'the': 0.5502, 'nephew': 11.6838, 'a': 3.5928, 'note': 2.0851, 'on': 3.3803, 'counter.': 4.4977}"
+alternating1,12,34.59571051597595,"{'The': 0.5553, 'bartender': 6.3971, 'poured': 6.1354, 'a': 1.5801, 'glass': 1.5074, 'of': 0.0313, 'water': 1.9612, 'for': 4.9896, 'the': 0.1716, 'customer.': 4.5176}"
